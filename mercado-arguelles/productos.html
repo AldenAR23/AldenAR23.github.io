@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Productos | MERCADO ARGÜELLES</title>
+<meta name="description" content="Catálogo completo con precios en CUP y USD: bebidas, despensa, dulces, bebé y cuidado personal, cemento y diésel. Pide por WhatsApp.">
+<meta name="theme-color" content="#14250f">
+<meta property="og:title" content="Productos | MERCADO ARGÜELLES">
+<meta property="og:description" content="Catálogo completo con precios en CUP y USD: bebidas, despensa, dulces, bebé y cuidado personal, cemento y diésel. Pide por WhatsApp.">
+<meta property="og:image" content="https://aldenar23.github.io/mercado-arguelles/assets/compartir.jpg">
+<meta property="og:locale" content="es_CU">
+<link rel="icon" href="assets/icono.png">
+<link rel="apple-touch-icon" href="assets/icono.png">
+<link rel="preload" href="assets/fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fuentes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="catalogo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header id="site-header">
+  <a href="index.html" class="brand" aria-label="MERCADO ARGÜELLES, inicio">
+    <img src="assets/emblema.webp" alt="" width="44" height="44">
+    <span>MERCADO ARGÜELLES</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="index.html#ofertas">Ofertas</a>
+    <a href="productos.html" aria-current="page">Productos</a>
+    <a href="index.html#entrega">Entrega</a>
+    <a href="index.html#locales">Locales</a>
+  </nav>
+  <button class="btn-vale" type="button" data-abrir-vale>
+    Mi vale <span class="cuenta" data-cuenta>0</span>
+  </button>
+</header>
+
+<main id="contenido">
+<div class="cat-cab"><div class="wrap"><h1>Productos</h1><p>Precios aproximados, con la tasa del día. Te confirmamos el final por WhatsApp.</p></div></div>
+<div id="productos">
+  <form class="barra" id="filtros" role="search" aria-label="Buscar y filtrar productos">
+    <div class="barra-in">
+      <label class="buscar">
+        <span class="oculto">Buscar producto</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" name="q" placeholder="Buscar producto" autocomplete="off" enterkeyhint="search">
+      </label>
+      <button class="ver-filtros" id="ver-filtros" type="button" aria-expanded="false" aria-controls="mas-filtros">Filtros<span></span></button>
+      <div class="mas-filtros" id="mas-filtros">
+        <label class="sel">Precio<select name="precio"><option value="">Cualquiera</option><option value="a">Menos de 10 000 CUP</option><option value="b">De 10 000 a 25 000 CUP</option><option value="c">25 000 CUP o más</option></select></label>
+        <label class="sel">Orden<select name="orden"><option value="">Por categoría</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option><option value="nombre">De la A a la Z</option></select></label>
+        <label class="marca"><input type="checkbox" name="oferta"> En oferta</label>
+        <label class="marca"><input type="checkbox" name="hay"> Disponible</label>
+      </div>
+    </div>
+    <div class="categorias" id="categorias" role="group" aria-label="Categorías"></div>
+  </form>
+  <div class="wrap resumen"><p id="cuantos" role="status"></p><button type="button" id="limpiar" hidden>Quitar filtros</button></div>
+  <div id="lista"></div>
+  <div class="vacio wrap" id="vacio" hidden><p>No hay productos con esos filtros. Escríbenos por WhatsApp y te decimos si lo podemos conseguir.</p><div><button class="btn btn-verde" type="button">Quitar filtros</button><a class="btn btn-borde" data-wa href="https://wa.me/5359515990">Escribir por WhatsApp</a></div></div>
+  <noscript><p class="vacio wrap">Para ver el catálogo hace falta activar JavaScript. También puedes pedirlo por WhatsApp al +53 59515990.</p></noscript>
+</div>
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <img src="assets/emblema.webp" alt="" width="64" height="64" loading="lazy">
+    <p><strong>MERCADO ARGÜELLES</strong><br>Todo lo que necesitas, siempre cerca de ti.<br><span id="pie-direccion"></span></p>
+    <nav aria-label="Pie">
+      <a href="creditos.html">Créditos de fotos</a>
+    </nav>
+    <p class="legal">La venta de bebidas alcohólicas es solo para mayores de 18 años. Los precios son aproximados y cambian con la tasa del día; los confirmamos al recibir tu pedido.</p>
+    <p class="firma">Creado por Scaliq Agency</p>
+  </div>
+</footer>
+
+<button class="vale-flotante" type="button" data-abrir-vale hidden>
+  <span>Mi vale (<span data-cuenta>0</span>)</span><strong data-total></strong>
+</button>
+
+<dialog id="vale" class="vale" aria-labelledby="t-vale">
+  <form class="ticket" id="form-vale" novalidate>
+    <div class="ticket-cab">
+      <h2 id="t-vale" tabindex="-1">Tu vale</h2>
+      <button type="button" class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div id="vale-lineas"></div>
+    <div id="vale-datos">
+      <fieldset class="opciones">
+        <legend>¿Cómo lo recibes?</legend>
+        <label><input type="radio" name="entrega" value="recoger" checked> Paso a recogerlo</label>
+        <label><input type="radio" name="entrega" value="domicilio"> A domicilio, con costo adicional</label>
+      </fieldset>
+      <div id="campos-recoger"><label class="campo">Local<select name="local" id="sel-local"></select></label></div>
+      <div id="campos-domicilio" hidden>
+        <label class="campo">Dirección y reparto<input name="direccion" autocomplete="street-address" maxlength="160"></label>
+        <label class="campo">Referencia (opcional)<input name="referencia" maxlength="120" placeholder="Color de la casa, piso, entre qué calles"></label>
+        <p class="nota">El costo de la mensajería depende del lugar. Te lo decimos por WhatsApp antes de salir.</p>
+      </div>
+      <label class="campo">Tu nombre<input name="nombre" autocomplete="name" maxlength="60"></label>
+      <label class="campo">Nota (opcional)<input name="nota" maxlength="200" placeholder="Sabor, talla, hora…"></label>
+      <label class="campo">Enviar a<select name="telefono" id="sel-tel"></select></label>
+      <dl class="totales" id="totales"></dl>
+      <p class="error" id="vale-error" role="alert"></p>
+      <button class="btn btn-wa" type="submit">Enviar pedido por WhatsApp</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="ficha" class="ficha" aria-labelledby="t-ficha"><div id="ficha-in"></div></dialog>
+<div id="aviso-vivo" class="oculto" aria-live="polite"></div>
+
+<script>document.write('<script src="catalogo.js?v=' + Math.floor(Date.now() / 6e4) + '"><\/script>');</script>
+<script src="js/comun.js"></script>
+<script src="js/tienda.js"></script>
+<script src="js/productos.js"></script>
+</body>
+</html>

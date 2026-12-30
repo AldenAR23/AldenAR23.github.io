@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>MERCADO ARGÜELLES | Tienda en Cienfuegos con pedidos por WhatsApp</title>
+<meta name="description" content="Bebidas, despensa, dulces, pañales y cemento por caja, blíster o paquete en Cienfuegos. Arma tu vale, pide por WhatsApp y recoge en tienda o recibe en casa.">
+<meta name="theme-color" content="#14250f">
+<meta property="og:title" content="MERCADO ARGÜELLES | Tienda en Cienfuegos con pedidos por WhatsApp">
+<meta property="og:description" content="Bebidas, despensa, dulces, pañales y cemento por caja, blíster o paquete en Cienfuegos. Arma tu vale, pide por WhatsApp y recoge en tienda o recibe en casa.">
+<meta property="og:image" content="https://aldenar23.github.io/mercado-arguelles/assets/compartir.jpg">
+<meta property="og:locale" content="es_CU">
+<link rel="icon" href="assets/icono.png">
+<link rel="apple-touch-icon" href="assets/icono.png">
+<link rel="preload" href="assets/fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fuentes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero/cristal.webp" as="image">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/portada.css">
+</head>
+<body class="portada">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header id="site-header">
+  <a href="#hero" class="brand" aria-label="MERCADO ARGÜELLES, inicio">
+    <img src="assets/emblema.webp" alt="" width="44" height="44">
+    <span>MERCADO ARGÜELLES</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#ofertas">Ofertas</a>
+    <a href="productos.html">Productos</a>
+    <a href="#entrega">Entrega</a>
+    <a href="#locales">Locales</a>
+  </nav>
+  <button class="btn-vale" type="button" data-abrir-vale>
+    Mi vale <span class="cuenta" data-cuenta>0</span>
+  </button>
+</header>
+
+<main id="contenido">
+<section id="hero" aria-label="Los más vendidos" data-claro="si">
+  <div id="manto" aria-hidden="true"></div>
+  <div class="aros" aria-hidden="true"></div>
+  <p class="h-cuenta" id="h-cuenta" aria-hidden="true">01</p>
+  <div class="h-lema">
+    <h1>Todo lo que necesitas, siempre cerca de ti.</h1>
+    <p class="estado" id="estado">&nbsp;</p>
+  </div>
+  <div class="arco" id="arco" role="group" aria-label="Productos más vendidos">
+    <button type="button" class="pieza centro" data-pieza="cerveza-cristal-lata"><span><img src="assets/hero/cristal.webp" width="376" height="720" alt="" draggable="false" fetchpriority="high"></span></button>
+    <button type="button" class="pieza" data-pieza="agua-1500ml"><span><img src="assets/hero/agua.webp" width="211" height="817" alt="" draggable="false" decoding="async"></span></button>
+    <button type="button" class="pieza" data-pieza="huevos"><span><img src="assets/hero/huevos.webp" width="640" height="301" alt="" draggable="false" decoding="async"></span></button>
+    <button type="button" class="pieza" data-pieza="aceite-abrilsem"><span><img src="assets/hero/aceite.webp" width="265" height="920" alt="" draggable="false" decoding="async"></span></button>
+    <button type="button" class="pieza" data-pieza="ketchup-kurtz"><span><img src="assets/hero/ketchup.webp" width="424" height="920" alt="" draggable="false" decoding="async"></span></button>
+  </div>
+  <div class="h-info">
+    <p class="h-titulo" id="h-titulo" aria-hidden="true"><span class="renglon">Cerveza Cristal</span></p>
+    <p class="oculto" id="h-lector" aria-live="polite"></p>
+    <p class="h-precio" id="h-precio">&nbsp;</p>
+    <div class="h-acciones">
+      <button class="btn btn-h" type="button" id="h-sumar">Añadir al vale</button>
+      <a class="btn btn-h2" href="productos.html">Ver productos</a>
+    </div>
+  </div>
+  <div class="h-mando">
+    <button type="button" id="h-ant" aria-label="Producto anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button>
+    <div class="h-puntos" id="h-puntos"></div>
+    <button type="button" id="h-sig" aria-label="Producto siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+    <button type="button" class="h-auto" id="h-auto" aria-label="Pausar el cambio automático"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pa" d="M7 5v10M13 5v10"/><path class="pl" d="M7 4.5v11l8-5.5z"/></svg></button>
+  </div>
+</section>
+
+<div class="franja"><div class="wrap"><dl class="pizarra" id="tasas" aria-label="Tasa de cambio"></dl></div></div>
+
+<section id="destacados" aria-labelledby="t-destacados">
+  <div class="wrap">
+    <div class="dest-cab">
+      <h2 class="sube-t" id="t-destacados"><span>Productos destacados</span></h2>
+      <div class="flechas"><button type="button" id="dest-ant" aria-label="Productos anteriores"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button><button type="button" id="dest-sig" aria-label="Más productos"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button></div>
+    </div>
+  </div>
+  <div class="dest-pista" id="dest-pista" tabindex="0" role="group" aria-label="Productos destacados"></div>
+  <div class="wrap dest-pie">
+    <a class="btn btn-verde" href="productos.html">Ver todos los productos</a>
+    <nav class="dest-cats" id="dest-cats" aria-label="Categorías"></nav>
+  </div>
+  <noscript><p class="wrap">Para ver el catálogo hace falta activar JavaScript. También puedes pedirlo por WhatsApp al +53 59515990.</p></noscript>
+</section>
+
+<section id="ofertas" aria-labelledby="t-ofertas">
+  <div class="wrap">
+    <h2 class="sube-t" id="t-ofertas"><span>Ofertas de la semana</span></h2>
+    <p class="ofertas-nota">Precios aproximados. Te confirmamos el final por WhatsApp.</p>
+    <div class="ofertas-lista" id="ofertas-lista"></div>
+  </div>
+</section>
+
+<section id="comprar" aria-labelledby="t-comprar">
+  <div class="c-marco">
+    <p class="c-num" id="c-num" aria-hidden="true">1</p>
+    <div class="wrap c-grid">
+      <div class="c-texto">
+        <h2 id="t-comprar">Cómo comprar</h2>
+        <ol class="c-pasos">
+          <li class="paso"><h3>Arma tu vale</h3><p>Toca «Añadir» en lo que quieras llevar. Vendemos por caja, blíster o paquete, y el vale va sumando solo.</p></li>
+          <li class="paso"><h3>Elige cómo lo recibes</h3><p>Pasas a buscarlo por el local que te quede mejor o te lo llevamos, con un costo adicional según el lugar.</p></li>
+          <li class="paso"><h3>Mándalo por WhatsApp</h3><p>Se abre el chat con el pedido ya escrito. Solo tienes que pulsar enviar.</p></li>
+          <li class="paso"><h3>Confirmamos contigo</h3><p>Te respondemos con el total a la tasa del día. Nada se prepara hasta que digas que sí.</p></li>
+        </ol>
+        <div class="c-guia" id="c-guia"><button type="button" aria-label="Paso 1"></button><button type="button" aria-label="Paso 2"></button><button type="button" aria-label="Paso 3"></button><button type="button" aria-label="Paso 4"></button></div>
+        <a class="btn btn-tag c-boton" href="productos.html">Empezar mi vale</a>
+      </div>
+      <div class="c-escena" aria-hidden="true"><div class="papel" id="papel"><div class="cara"></div><div class="cara dorso"></div></div></div>
+    </div>
+  </div>
+  <div id="escenas" hidden>
+    <div><p class="v-tit">Tu vale</p><p class="v-lin"><img src="assets/hero/cristal.webp" alt="" loading="lazy"><span>1 caja<br>Cerveza Cristal</span></p><p class="v-lin"><img src="assets/hero/aceite.webp" alt="" loading="lazy"><span>1 caja<br>Aceite de soya</span></p><p class="v-lin"><img src="assets/hero/agua.webp" alt="" loading="lazy"><span>2 blísteres<br>Agua 1,5 L</span></p></div>
+    <div><p class="v-tit">¿Cómo lo recibes?</p><p class="v-op si">Paso a recogerlo</p><p class="v-op">A domicilio</p><p class="v-nota">La mensajería se paga aparte y depende del lugar.</p></div>
+    <div><p class="v-tit">WhatsApp</p><p class="v-msg">Pedido para MERCADO ARGÜELLES<br>1 caja: Cerveza Cristal<br>1 caja: Aceite de soya<br>2 blísteres: Agua 1,5 L<br>Recojo en: Avenida 52</p><p class="v-enviar">Enviar</p></div>
+    <div><p class="v-tit">Tu respuesta</p><p class="v-sello">Confirmado</p><p class="v-nota">Te decimos el total antes de preparar nada.</p></div>
+  </div>
+</section>
+
+<section id="entrega" aria-labelledby="t-entrega">
+  <div class="wrap entrega-grid">
+    <div>
+      <h2 class="sube-t" id="t-entrega"><span>Te lo llevamos a la puerta</span></h2>
+      <p class="lead">La mensajería se paga aparte y no tiene un precio fijo: depende de dónde haya que entregar.</p>
+      <button class="btn btn-tinta" type="button" data-abrir-vale>Preparar mi pedido</button>
+    </div>
+    <ul class="datos-entrega">
+      <li><h3>Marca «A domicilio» en tu vale</h3><p>Está justo debajo de los productos que añadiste.</p></li>
+      <li><h3>Dinos dónde es</h3><p>Dirección, reparto y una referencia para no dar vueltas.</p></li>
+      <li><h3>Confirmas el costo antes de que salga</h3><p>Te lo decimos por WhatsApp y tú decides.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="locales" aria-labelledby="t-locales">
+  <div class="wrap">
+    <h2 class="sube-t" id="t-locales"><span>Dónde estamos</span></h2>
+    <p class="nota-local" id="aviso-local"></p>
+    <div class="locales-grid">
+      <img class="loc-foto" src="assets/fachada.webp" width="809" height="1080" loading="lazy" alt="Fachada de Mercados Argüelles: portal de columnas blancas, pared amarilla y la puerta abierta">
+      <div>
+        <div class="locales-lista" id="locales-lista"></div>
+        <div class="contacto"><h3>Teléfonos y WhatsApp</h3><ul id="telefonos"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <img src="assets/emblema.webp" alt="" width="64" height="64" loading="lazy">
+    <p><strong>MERCADO ARGÜELLES</strong><br>Todo lo que necesitas, siempre cerca de ti.<br><span id="pie-direccion"></span></p>
+    <nav aria-label="Pie">
+      <a href="creditos.html">Créditos de fotos</a>
+    </nav>
+    <p class="legal">La venta de bebidas alcohólicas es solo para mayores de 18 años. Los precios son aproximados y cambian con la tasa del día; los confirmamos al recibir tu pedido.</p>
+    <p class="firma">Creado por Scaliq Agency</p>
+  </div>
+</footer>
+
+<button class="vale-flotante" type="button" data-abrir-vale hidden>
+  <span>Mi vale (<span data-cuenta>0</span>)</span><strong data-total></strong>
+</button>
+
+<dialog id="vale" class="vale" aria-labelledby="t-vale">
+  <form class="ticket" id="form-vale" novalidate>
+    <div class="ticket-cab">
+      <h2 id="t-vale" tabindex="-1">Tu vale</h2>
+      <button type="button" class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div id="vale-lineas"></div>
+    <div id="vale-datos">
+      <fieldset class="opciones">
+        <legend>¿Cómo lo recibes?</legend>
+        <label><input type="radio" name="entrega" value="recoger" checked> Paso a recogerlo</label>
+        <label><input type="radio" name="entrega" value="domicilio"> A domicilio, con costo adicional</label>
+      </fieldset>
+      <div id="campos-recoger"><label class="campo">Local<select name="local" id="sel-local"></select></label></div>
+      <div id="campos-domicilio" hidden>
+        <label class="campo">Dirección y reparto<input name="direccion" autocomplete="street-address" maxlength="160"></label>
+        <label class="campo">Referencia (opcional)<input name="referencia" maxlength="120" placeholder="Color de la casa, piso, entre qué calles"></label>
+        <p class="nota">El costo de la mensajería depende del lugar. Te lo decimos por WhatsApp antes de salir.</p>
+      </div>
+      <label class="campo">Tu nombre<input name="nombre" autocomplete="name" maxlength="60"></label>
+      <label class="campo">Nota (opcional)<input name="nota" maxlength="200" placeholder="Sabor, talla, hora…"></label>
+      <label class="campo">Enviar a<select name="telefono" id="sel-tel"></select></label>
+      <dl class="totales" id="totales"></dl>
+      <p class="error" id="vale-error" role="alert"></p>
+      <button class="btn btn-wa" type="submit">Enviar pedido por WhatsApp</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="ficha" class="ficha" aria-labelledby="t-ficha"><div id="ficha-in"></div></dialog>
+<div id="aviso-vivo" class="oculto" aria-live="polite"></div>
+
+<script>document.write('<script src="catalogo.js?v=' + Math.floor(Date.now() / 6e4) + '"><\/script>');</script>
+<script src="js/comun.js"></script>
+<script src="js/tienda.js"></script>
+<script src="js/portada.js"></script>
+</body>
+</html>
