@@ -180,7 +180,7 @@
   const como = $('#comprar');
   if (como && !calmo.matches && CSS.supports('position', 'sticky')) {
     como.classList.add('fijo');
-    const pasos = $$('#comprar .paso'), papel = $('#papel'), caras = $$('#papel .cara'), escenas = $$('#escenas>*').map(e => e.innerHTML), num = $('#c-num'), guia = $$('#c-guia button');
+    const pasos = $$('#comprar .paso'), papel = $('#papel'), caras = $$('#papel .cara'), escenas = $$('#escenas>*').map(e => e.innerHTML), nums = $$('#c-num, .c-num-lado'), guia = $$('#c-guia button');
     let act = -1, pend = 0;
     const poner = i => {
       if (i === act) return; const primero = act < 0; act = i;
@@ -188,7 +188,7 @@
       papel.style.transform = `rotateY(${i * 180}deg)`;
       pasos.forEach((p, n) => p.classList.toggle('va', n === i));
       guia.forEach((b, n) => n === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'));
-      num.textContent = i + 1; if (!primero) num.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: 'ease' });
+      nums.forEach(n => { n.textContent = i + 1; if (!primero) n.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: 'ease' }); });
     };
     const leer = () => { pend = 0; const r = como.getBoundingClientRect(), t = r.height - innerHeight; if (r.top > innerHeight || r.bottom < 0) return; poner(lim(Math.floor(-r.top / t * 4), 0, 3)); };
     addEventListener('scroll', () => { if (!pend) pend = requestAnimationFrame(leer); }, { passive: true });
